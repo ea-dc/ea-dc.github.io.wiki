@@ -4,3 +4,5 @@
   * [Instalação no Ubuntu](Instalação-do-VSCode-no-Ubuntu)
   * [Instalação no Windows](Instalação-do-VSCode-no-Windows)
   * [Configuração para edição](Configuração-do-VSCode)
+* Quarto
+  * [Instalação](Instalação-do-Quarto)
