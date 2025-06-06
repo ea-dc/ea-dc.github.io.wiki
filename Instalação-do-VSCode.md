@@ -1,3 +1,5 @@
+## Ubuntu
+
 O VSCode pode ser instalado de várias formas.
 
 ### Médodo 1: snap
@@ -24,3 +26,7 @@ $ code -v
 258e40fedc6cb8edf399a463ce3a9d32e7e1f6f3
 x64
 ```
+
+## Windows
+
+To do...
