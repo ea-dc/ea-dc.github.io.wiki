@@ -1,3 +1,4 @@
 # Instalação e configuração
 
-* [VSCode no Ubuntu](vscode-ubuntu)
+* Instalação do VSCode
+** [Ubuntu](Instalação-do-VSCode-no-Ubuntu)
