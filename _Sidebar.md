@@ -1,8 +1,7 @@
 ## Instalação e configuração
 
 * VSCode
-  * [Instalação no Ubuntu](Instalação-do-VSCode-no-Ubuntu)
-  * [Instalação no Windows](Instalação-do-VSCode-no-Windows)
+  * [Instalação](Instalação-do-VSCode)
   * [Configuração](Configuração-do-VSCode)
 * Quarto
   * [Instalação](Instalação-do-Quarto)
