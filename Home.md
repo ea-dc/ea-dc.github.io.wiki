@@ -1,1 +1,1 @@
-Welcome to the ea-dc.github.io wiki!
+[Ubuntu](ubuntu)
