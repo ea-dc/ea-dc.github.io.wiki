@@ -1,1 +1,1 @@
-[Ubuntu](ubuntu)
+* [Ubuntu](Instalação-e-configuração-no-Ubuntu)
