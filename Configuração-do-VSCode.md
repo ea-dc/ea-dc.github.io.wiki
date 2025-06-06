@@ -1,5 +1,3 @@
-# Configuração do VSCode
-
 ## Instalação de extensões
 
 * Execute o VSCode
