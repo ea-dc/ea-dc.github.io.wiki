@@ -1,5 +1,3 @@
-# Instalação do VSCode no Ubuntu
-
 O VSCode pode ser instalado de várias formas.
 
 ### Médodo 1: snap
