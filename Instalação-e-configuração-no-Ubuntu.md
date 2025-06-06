@@ -2,7 +2,7 @@
 
 ## Instalação do Quarto
 
-Viste o site https://quarto.org/docs/get-started e baixe a última versão do Quarto no formato `deb`.
+Viste o site do [Quarto](https://quarto.org/docs/get-started){target="_blank"} e baixe a última versão do Quarto no formato `deb`.
 
 Abra um terminal no diretório onde o arquivo foi salvo e faça a instalação.
 
