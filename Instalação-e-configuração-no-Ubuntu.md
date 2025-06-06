@@ -2,7 +2,7 @@
 
 ## Instalação do Quarto
 
-Viste o site do [Quarto](https://quarto.org/docs/get-started){target="_blank"} e baixe a última versão do Quarto no formato `deb`.
+Viste a página de [download do Quarto](https://quarto.org/docs/get-started) e baixe a última versão do Quarto no formato `deb`.
 
 Abra um terminal no diretório onde o arquivo foi salvo e faça a instalação.
 
@@ -44,7 +44,7 @@ $ sudo snap install --classic code
 
 ### Médodo 2: pacote `deb`
 
-Visite https://code.visualstudio.com/Download e baixe o arquivo `deb` para o Ubuntu.
+Visite a página de [download do VSCode](https://code.visualstudio.com/Download) e baixe o arquivo `deb` para o Ubuntu.
 
 Abra um terminal no diretório onde o arquivo foi salvo e faça a instalação.
 
@@ -61,5 +61,4 @@ $ code -v
 x64
 ```
 
-
-# Configuração para publicação
+Configure o VSCode seguindo as [orientações de configuração](Orientações-de-configuração-do-VSCode).
