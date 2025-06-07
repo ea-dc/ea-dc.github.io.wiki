@@ -4,11 +4,18 @@ Entre em contato com o [administrador](mailto:jander@ufscar.br) e solicite a inc
 
 ## Obtenção do repositório
 
+**Para clonagem e edição é necessário que tenha sido configurado o acesso ao GitHub**.
+
 A edição dos arquivos é feita localmente na máquina do usuário. Para isso, é preciso obter os arquivos clonando o repositório.
 
 A clonagem pode ser feita por uma das formas descritas na sequência.
 
-## Linha de comando
+### VSCode
+
+Abra o VSCode.
+
+
+### Linha de comando no Ubuntu
 
 Caso não tenha uma chave registrada no GitHub, clone o repositório por HTTP.
 
